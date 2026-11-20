@@ -1,5 +1,11 @@
 # Qwen3.8-Flash-Next NVFP4 on ONE DGX Spark — decode-optimized
 
+> **⚡ Want ~2× the speed? See [Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast](https://github.com/prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast):**
+> ~101 tok/s prose, ~133 tok/s code and ~250 tok/s across 4 requests on a single DGX Spark, plus image input
+> (this repo: ~57 / ~82 tok/s). It runs the Hibana engine's `fast` profile (3-bit experts, relaxed speculative
+> acceptance), so it is slightly lossy. Use this repo when you want the original checkpoint's weights and
+> exact or high-fidelity outputs.
+
 > **Built on [MiaAI-Lab's single-DGX-Spark recipe](https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-Single-DGX-Spark)
 > and their [`Mia-AiLab/Qwen3.8-Flash-Next-NVFP4`](https://huggingface.co/Mia-AiLab/Qwen3.8-Flash-Next-NVFP4) checkpoint.**
 > The launch recipe, the patched vLLM model files, the packed-PLE builder and the memory watchdog in this repository come
