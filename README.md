@@ -1,5 +1,7 @@
 # Qwen3.8-Flash-Next NVFP4 on ONE DGX Spark — decode-optimized
 
+[![Follow @iamprestonlogan on X](https://img.shields.io/badge/Follow-%40iamprestonlogan-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamprestonlogan)
+
 > **⚡ Want ~2× the speed? See [Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast](https://github.com/prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast):**
 > ~101 tok/s prose, ~133 tok/s code and ~250 tok/s across 4 requests on a single DGX Spark, plus image input
 > (this repo: ~57 / ~82 tok/s). It runs the Hibana engine's `fast` profile (3-bit experts, relaxed speculative
